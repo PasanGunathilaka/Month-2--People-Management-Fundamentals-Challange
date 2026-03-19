@@ -1,0 +1,95 @@
+# Feedback Scenarios Using SBI + Request
+
+## 1. Alex — Positive Feedback
+
+### Situation
+During the last sprint planning session, the team was unclear about the order of work and there was some confusion around technical dependencies.
+
+### Behavior
+You stepped in, clarified the dependency order, highlighted a risk in the proposed approach, and helped the team align on a more practical sequence without taking over the entire conversation.
+
+### Impact
+That helped the team leave planning with better clarity and reduced the chance of rework later in the sprint. It also showed growing leadership presence and helped others make decisions faster.
+
+### Request
+Please keep doing this. In the next planning session, I would like you to go one step further and actively facilitate part of the discussion so you can continue building toward Tech Lead-level ownership.
+
+---
+
+## 2. Jordan — Constructive Feedback
+
+### Situation
+On the recent complex task you worked on, it became clear quite late that you were blocked on the design and unsure how to proceed.
+
+### Behavior
+You kept working on the problem longer than needed without escalating early, and by the time you asked for support, the timeline had already tightened.
+
+### Impact
+That reduced the time available for us to help, created pressure late in the task, and made the work feel more stressful than it needed to be.
+
+### Request
+For future complex tasks, I want you to pause earlier when you are stuck, write down what you know, what you are unsure about, and ask for help before too much time is lost. I would rather help early than recover late.
+
+---
+
+## 3. Sam — Growth Feedback
+
+### Situation
+Over the last few months, you have continued to deliver your assigned work steadily and with good quality.
+
+### Behavior
+You have been dependable, but you have mostly stayed within familiar areas and have not been stretching into broader ownership, mentoring, or problem-solving opportunities.
+
+### Impact
+The team benefits from your stability, but we are not getting the full value of your experience. It also limits your own growth and can make the role feel too routine over time.
+
+### Request
+I would like you to take on one stretch responsibility this quarter, either leading a technical improvement, mentoring a less experienced engineer, or owning a problem area outside your usual scope. Let us choose something meaningful and make it a clear goal.
+
+---
+
+## 4. Casey — Recognition Feedback
+
+### Situation
+During your first several months on the team, you have been ramping up on the codebase, team practices, and delivery expectations.
+
+### Behavior
+You have learned quickly, asked thoughtful questions, and applied feedback well. On recent tasks, you showed good progress in understanding the problem and improving your execution rather than repeating the same mistakes.
+
+### Impact
+That has built confidence that you are developing in the right direction. It also makes it easier for the team to invest in you because your effort is translating into visible growth.
+
+### Request
+Please continue using feedback this way. I also want you to start writing down key lessons after challenging tasks so we can speed up your growth and help you build confidence from one assignment to the next.
+
+---
+
+## 5. Morgan — Conflict Feedback
+
+### Situation
+In the recent design discussion with Riley, there was disagreement about the implementation approach and the conversation became tense.
+
+### Behavior
+You made strong points and your technical reasoning was solid, but at a few moments you pushed your position quickly and did not leave enough room for the other person to explain their thinking fully.
+
+### Impact
+Even when your intent was good, it made the conversation feel more adversarial than collaborative. That can reduce psychological safety and make it harder for the team to reach the best decision together.
+
+### Request
+In future disagreements, I would like you to slow down slightly, ask one more clarifying question before pushing the recommendation, and help frame the discussion around trade-offs rather than positions. Your collaboration strength is one of your biggest assets, and this will make it even stronger in conflict situations.
+
+---
+
+## 6. Riley — Difficult Feedback
+
+### Situation
+Over the last several weeks, there have been multiple cases where work progressed more slowly than expected and status was not visible until late.
+
+### Behavior
+You have missed some intermediate checkpoints and have not consistently raised risks early when work was slipping.
+
+### Impact
+That has made planning harder for the team and reduced confidence in delivery timelines. Because others depend on your work, the lack of visibility has had a broader effect than just the task itself.
+
+### Request
+Starting now, I need you to make your status and risks visible earlier and more consistently. If a task is slipping, I expect you to raise it before the deadline becomes a problem. We will support you, but we also need a clear improvement in predictability and communication.
